@@ -25,8 +25,8 @@ each step boundary; setting it to 0 makes the bonus decay linearly.
   exercise
 
 .. aplusmeta::
-  :close-time: 2031-01-01 12:00
-  :early-time: 2030-12-31 12:00
+  :close-time: 2030-12-31 12:00
+  :early-time: 2030-12-30 12:00
   :early-bonus: 0.1
   :early-bonus-in-use:
   :early-bonus-decay-steps: 0
