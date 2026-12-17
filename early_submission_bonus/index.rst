@@ -2,9 +2,8 @@ Early submission bonus example
 ==============================
 
 This mock module demonstrates the early submission bonus configuration.
-Its early cutoff matches the normal deadline used by the other A+ Manual
-modules. The module itself closes one day later so the early cutoff is within
-the module's opening and closing times.
+Its early cutoff is one day before the normal deadline used by the other A+ Manual
+modules.
 
 The early bonus settings apply to every assignment in this module. The
 `early-time` option sets the bonus cutoff, which must fall after the module
